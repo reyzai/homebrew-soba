@@ -23,7 +23,7 @@ cask "soba" do
   uninstall quit: "ai.reyz.soba"
 
   zap trash: [
-    "~/.soba",
+    "~/.soba/plugin",
     "~/Library/Application Support/ai.reyz.soba",
     "~/Library/Caches/ai.reyz.soba",
     "~/Library/HTTPStorages/ai.reyz.soba",
