@@ -1,9 +1,9 @@
 cask "soba" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.0"
-  sha256 arm:   "318b377d7b6e64221880cfc93445c429eed8a35e8a9c12fbe7e3b5b9836ce098",
-         intel: "e47caff9fe2c01cbee9588902a57ebd7e5ea6a82497a92bc296b912ee00e01fd"
+  version "0.8.0"
+  sha256 arm:   "47aaf6609dd1b6818b75ca4df5725a1a9de6279e213a609786cae3a3f9820631",
+         intel: "c99fe25590d6c5fd714d6ab66d5c433b636918a816a876f4806238b3e71f2cd6"
 
   url "https://github.com/reyzai/soba/releases/download/v#{version}/Soba_#{version}_#{arch}.dmg"
   name "Soba"
